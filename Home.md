@@ -94,12 +94,12 @@ The intent of this framework is not to introduce a tool to enforce rigid linguis
 
 For example, in the performing arts, people often use the word “production” with various meanings. It can be a loaded term. Take for example:
 
-> Did you see that amazing production of [Controlled Damage](https://www.canadianplayoutlet.com/products/controlled-damage-by-andrea-scott) by Andrea Scott?
+> Did you see that amazing production of Controlled Damage by Andrea Scott? 
 > What production elements (costumes, set, props) did you like most?
 
 The word production requires disambiguation in these two instances. Rather than using a different word in each case, MILOPA has two different classes that can be used to disambiguate the two meanings. Using MILOPA to achieve this, the two usages could be clarified like so:
 
-> Did you see that amazing production [pair-cg: PERFORMANCE_WORK] of [Controlled Damage](https://www.canadianplayoutlet.com/products/controlled-damage-by-andrea-scott) by Andrea Scott?” 
+> Did you see that amazing production [pair-cg: PERFORMANCE_WORK] of Controlled Damage by Andrea Scott?” 
 > What production elements [pair-cg: TANGIBLE_REALIZATION_ELEMENT] did you like most?
 
 The MILOPA ontology is not provided as an extensive resource of terms that can be used for all possible instances. Rather it has been constructed as a selection of core concepts that offer a common foundation upon which future representational efforts can build off.
