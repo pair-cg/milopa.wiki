@@ -165,7 +165,7 @@ We acknowledge the support of the Canada Council for the Arts.
 
 ## Additional Resources: 
 [Arstdata event structured data templates](https://culturecreates.github.io/artsdata-data-model/gabarits-jsonld/README.html) (to be used by web developers to implement custom metadata solutions)
-[Ways that arts organizations can use ChatGPT to improve their metadata markup](https://github.com/pair-cg/general-contributions/wiki/3.-Case-Study:-How-to-structure-performing-arts-information-using-computational-tools)
+[webcode tools](https://webcode.tools/generators/structured-data/event) as a basic structured data generator
 
 ### Use Case Experiments
 Structuring a performing arts event with Schema.org using GPT-3 
