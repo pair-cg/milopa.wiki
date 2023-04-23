@@ -34,11 +34,12 @@ These frameworks may not be supported by all applications and services. Schema i
 The event schema includes a wide range of properties, including the name of the event, its location, start and end times, ticket prices, performers or speakers, and other relevant details.
 
 While Schema.org is a powerful tool for structuring content, there are several limitations to consider:
-Implementation: Schema.org markup must be added to each individual web page, which can be time-consuming for organizations with a large amount of content. Complex event schedules can also be difficult to implement.
 
-Standardization: While Schema.org is widely adopted, there are still inconsistencies in its use across different websites and industries. This can make it difficult for applications to consistently interpret and use the markup.
+1. Implementation: Schema.org markup must be added to each individual web page, which can be time-consuming for organizations with a large amount of content. Complex event schedules can also be difficult to implement.
 
-Limited scope: Schema.org only covers a limited set of information types, which may not be sufficient for some arts organizations' needs.
+1. Standardization: While Schema.org is widely adopted, there are still inconsistencies in its use across different websites and industries. This can make it difficult for applications to consistently interpret and use the markup.
+
+1. Limited scope: Schema.org only covers a limited set of information types, which may not be sufficient for some arts organizations' needs.
 
 Some of the scope limitations include:
 
