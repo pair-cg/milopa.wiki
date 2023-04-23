@@ -177,9 +177,10 @@ Structuring a performing arts event with Schema.org using GPT-3
 Mariel Marshall is an interdisciplinary artist and technology developer based in Toronto, Canada. She is a core member of the Toronto/Brooklyn experimental performance collective [bluemouth inc](http://www.bluemouthinc.com/). and the founder of [Tandem Experiences](https://tandemexperiences.com/about), a company developing tools to improve audience discoverability. Mariel co-organizes the [Performing Arts Information Representation Community Group](https://www.w3.org/community/pair-cg/) at the W3C, an international group dedicated to community-sourcing the foundational infrastructure to power the next generation of AI tools and software for the arts. Mariel has a degree in Theatre Studies from York University and is a graduate of the devised theatre specialization. She serves on the Dean's Advisory Committee at AMPD at Yorku.
 
 Daniela Rosu is a postdoctoral fellow at the Centre for Social Services Engineering at the University of Toronto, where she leads the development of web-based, AI-powered decision support systems and contributes to the development of information representation standards for social services, creative mixed use development and social impact evaluation. Before joining the Centre, she was a postdoctoral fellow at the University of Ottawa where she helped develop an ontology-driven framework to support the dynamic formation of interdisciplinary healthcare teams as well as a comprehensive mitigation framework for the concurrent application of multiple clinical practice guidelines. Dr. Rosu received her PhD from the Department of Computer Science at the University of Toronto. Her PhD research was in collaboration with researchers at the University Health Network and she developed computational techniques for semantic data integration and knowledge discovery in biomedicine.
-Sources:
-Nesta, The Future of Digital Culture (2019) https://media.nesta.org.uk/documents/Digital-Culture-2019.pdf
-Google, "About Rich Results & Structured Data":[ https://developers.google.com/search/docs/guides/intro-structured-data](https://developers.google.com/search/docs/guides/intro-structured-data)
-LDFI: Schema Structured Data for Performing Arts Events https://linkeddigitalfuture.ca/2021/10/26/schema-structured-data-for-performing-arts-events/
-Schema.org, "What is Schema.org?":[ https://schema.org/docs/about.html](https://schema.org/docs/about.html)
+
+## Sources:
+* Nesta, The Future of Digital Culture (2019) https://media.nesta.org.uk/documents/Digital-Culture-2019.pdf
+* Google, "About Rich Results & Structured Data":[ https://developers.google.com/search/docs/guides/intro-structured-data](https://developers.google.com/search/docs/guides/intro-structured-data)
+* LDFI: Schema Structured Data for Performing Arts Events https://linkeddigitalfuture.ca/2021/10/26/schema-structured-data-for-performing-arts-events/
+* Schema.org, "What is Schema.org?":[ https://schema.org/docs/about.html](https://schema.org/docs/about.html)
 
