@@ -152,4 +152,33 @@ Definition: The PERFORMANCE_WORK is the conceptual plan for how elements (such a
 Motivation for inclusion:
 This term is necessary to separate the performance itself (the performance realization) from the thing which is performed (the performance work).
 
+## Conclusion
+MILOPA is an initial and timely response to the current information needs of computational tools. However, more work is needed to allow for real adoption and use of the tool. MILOPA is simply a starting place for these conversations to take place. More work is necessary to support and develop the framework and to encourage its adoption alongside more widely used and known efforts such as Schema.org. By adopting existing frameworks while continuing to develop new efforts, arts and culture organizations can make a meaningful contribution to the future of the sector in an ever-changing digital world.
+
+As this undertaking continues, arts organizations and artists are invited to get involved with these efforts, to ask questions and to challenge the possibilities of information sharing and reuse in the domain. To join the PAIR-CG, please visit https://www.w3.org/community/pair-cg/
+
+## Contributors
+A big thank you to the entire PAIR-CG membership, without whom this work would not have been possible. A special thanks to the Chair of the PAIR-CG Sarah Bay-Cheng, authors Mariel Marshall, Daniela Rosu and contributors Dessa Hayes, Beat Estermann, Frédéric Julien, Daniel Webster.
+
+We acknowledge the support of the Canada Council for the Arts.
+
+## Additional Resources: 
+[Arstdata event structured data templates](https://culturecreates.github.io/artsdata-data-model/gabarits-jsonld/README.html) (to be used by web developers to implement custom metadata solutions)
+[Ways that arts organizations can use ChatGPT to improve their metadata markup](https://github.com/pair-cg/general-contributions/wiki/3.-Case-Study:-How-to-structure-performing-arts-information-using-computational-tools)
+
+### Use Case Experiments
+Structuring a performing arts event with Schema.org using GPT-3 
+[Structuring bluemouth inc.’s Cafe Sarajevo with MILOPA using GPT-3](https://github.com/pair-cg/general-contributions/wiki/3.-Case-Study:-How-to-structure-performing-arts-information-using-computational-tools#structuring-cafe-sarajevo-with-milopa-using-gpt-3)
+
+
+### About the authors:
+
+Mariel Marshall is an interdisciplinary artist and technology developer based in Toronto, Canada. She is a core member of the Toronto/Brooklyn experimental performance collective [bluemouth inc](http://www.bluemouthinc.com/). and the founder of [Tandem Experiences](https://tandemexperiences.com/about), a company developing tools to improve audience discoverability. Mariel co-organizes the [Performing Arts Information Representation Community Group](https://www.w3.org/community/pair-cg/) at the W3C, an international group dedicated to community-sourcing the foundational infrastructure to power the next generation of AI tools and software for the arts. Mariel has a degree in Theatre Studies from York University and is a graduate of the devised theatre specialization. She serves on the Dean's Advisory Committee at AMPD at Yorku.
+
+Daniela Rosu is a postdoctoral fellow at the Centre for Social Services Engineering at the University of Toronto, where she leads the development of web-based, AI-powered decision support systems and contributes to the development of information representation standards for social services, creative mixed use development and social impact evaluation. Before joining the Centre, she was a postdoctoral fellow at the University of Ottawa where she helped develop an ontology-driven framework to support the dynamic formation of interdisciplinary healthcare teams as well as a comprehensive mitigation framework for the concurrent application of multiple clinical practice guidelines. Dr. Rosu received her PhD from the Department of Computer Science at the University of Toronto. Her PhD research was in collaboration with researchers at the University Health Network and she developed computational techniques for semantic data integration and knowledge discovery in biomedicine.
+Sources:
+Nesta, The Future of Digital Culture (2019) https://media.nesta.org.uk/documents/Digital-Culture-2019.pdf
+Google, "About Rich Results & Structured Data":[ https://developers.google.com/search/docs/guides/intro-structured-data](https://developers.google.com/search/docs/guides/intro-structured-data)
+LDFI: Schema Structured Data for Performing Arts Events https://linkeddigitalfuture.ca/2021/10/26/schema-structured-data-for-performing-arts-events/
+Schema.org, "What is Schema.org?":[ https://schema.org/docs/about.html](https://schema.org/docs/about.html)
 
