@@ -74,7 +74,7 @@ Ticket information | Ticket name: Single Ticket<br>Ticket price: $25.00 CAD<br>L
 Image |  http://progressfestival.org/wp-content/uploads/2019/11/Sarajevo_1400x600-1024x439.jpg
 Organizer Information | SummerWorks
 
-### Step 3: Prompt GPT-3
+### Step 3: Prompt ChatGPT
 
 1. Provide GPT-3 with the following prompt: 
 “Please structure the following using schema.org, provide the code in JSON-LD, and wrap the code in the appropriate script tag <script type="application/ld+json">.”
@@ -131,7 +131,7 @@ Great job, you’ve now validated your structured information and it’s ready t
 [Adding Structured Content to your Website or Application](https://github.com/pair-cg/general-contributions/wiki/3.-Case-Study:-How-to-structure-performing-arts-information-using-computational-tools#adding-structured-content-to-your-website-or-application)
 ***
 
-# Structuring Cafe Sarajevo with MiLOPA using GPT-3
+# Structuring Cafe Sarajevo with MiLOPA using ChatGPT
 
 Here we will experiment with structuring Cafe Sarajevo using MiLOPA concepts. The focus here is to archive elements of the work for researchers and others to access now that the show has completed.
 
@@ -151,7 +151,6 @@ CREATIVE_DELIVERY_METHOD | A headset system using RF headphones in combination w
 PHASE | Realization
 REALIZATION LOCATION | Toronto ON, Canada
 PREMIERE TYPE | North American Premiere
-PERFORMANCE_WORK_SCHEDULE | Thursday Jan. 30, 2020 at 9:00PM <br/>Thursday Jan. 30, 2020 at 9:00PM <br/>Friday Jan. 31 at 9:00PM <br/>Saturday Feb. 1 at 2:00PM <br/>Saturday Feb. 1 at 7:00PM <br/>Sunday Feb. 2 at 2:00PM <br/>Sunday Feb. 2 at 7:00PM
 
 ### Step 2: Prompt GPT-3 
 
@@ -226,38 +225,6 @@ PERFORMANCE_WORK_SCHEDULE | Thursday Jan. 30, 2020 at 9:00PM <br/>Thursday Jan. 
     },
     "phase": "Realization",
     "premiere_type": "North American Premiere",
-    "performance_work_schedule": [
-      {
-        "@type": "Schedule",
-        "start_date": "2020-01-30T21:00",
-        "end_date": "2020-01-30T23:00"
-      },
-      {
-        "@type": "Schedule",
-        "start_date": "2020-01-31T21:00",
-        "end_date": "2020-01-31T23:00"
-      },
-      {
-        "@type": "Schedule",
-        "start_date": "2020-02-01T14:00",
-        "end_date": "2020-02-01T16:00"
-      },
-      {
-        "@type": "Schedule",
-        "start_date": "2020-02-01T19:00",
-        "end_date": "2020-02-01T21:00"
-      },
-      {
-        "@type": "Schedule",
-        "start_date": "2020-02-02T14:00",
-        "end_date": "2020-02-02T16:00"
-      },
-      {
-        "@type": "Schedule",
-        "start_date": "2020-02-02T19:00",
-        "end_date": "2020-02-02T21:00"
-      }
-    ]
   }
 }
 </script>
