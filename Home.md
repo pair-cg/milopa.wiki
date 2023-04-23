@@ -14,14 +14,15 @@ This work is licensed under a[ Creative Commons Attribution 4.0 International Li
 
 ### Existing Representational Frameworks
 
-The best representational frameworks to use for structuring event information are those that are widely supported by search engines and other applications. The most widely used framework for representing event information today is Schema.org, which provides a set of types and properties for describing events, venues, performers, and related information.
+The best representational frameworks to use for structuring event information are those that are widely supported by search engines and other applications. The most widely used framework for representing event information today is [Schema.org](https://schema.org/), which provides a set of types and properties for describing events, venues, performers, and related information.
 Schema.org is supported by major search engines, including Bing, Google, Yahoo, and Yandex, as well as by other applications and services that rely on structured data. This means that by using Schema.org markup to structure event information it is possible to improve the visibility and discoverability of events across multiple platforms.
 
 In addition to Schema.org, there are many other frameworks which can be used, including:
 
-The International Committee for Documentation CIDOC-CRM [http://www.cidoc-crm.org/](http://www.cidoc-crm.org/](http://www.cidoc-crm.org/%5D(http://www.cidoc-crm.org/))
-Research Data Alliance [https://www.rd-alliance.org/](https://www.rd-alliance.org/](https://www.rd-alliance.org/%5D(https://www.rd-alliance.org/))
-The International Press Telecommunications Council [https://iptc.org/standards/](https://iptc.org/standards/](https://iptc.org/standards/%5D(https://iptc.org/standards/))
-The Dublin Core™ Metadata Initiative [https://dublincore.org/](https://dublincore.org/](https://dublincore.org/%5D(https://dublincore.org/))
-VRA Cor -  a data standard for the description of works of visual culture as well as the images that document them. [VRA Core](https://www.loc.gov/standards/vracore/)
+1. The International Committee for Documentation CIDOC-CRM [link](http://www.cidoc-crm.org/)
+1. Research Data Alliance [link](https://www.rd-alliance.org/)
+1. The International Press Telecommunications Council [link](https://iptc.org/standards/)
+1. The Dublin Core™ Metadata Initiative [link](https://dublincore.org/)
+1. VRA Cor -  a data standard for the description of works of visual culture as well as the images that document them. [link](https://www.loc.gov/standards/vracore/)
+
 These frameworks may not be supported by all applications and services. Schema is the most commonly known representation framework so it has been selected as a focus for this handbook. Additionally, this handbook will discuss MILOPA, the framework newly developed by the PAIR-CG.
