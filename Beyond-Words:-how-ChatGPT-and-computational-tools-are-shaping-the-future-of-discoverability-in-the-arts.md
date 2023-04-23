@@ -97,10 +97,6 @@ We acknowledge the support of the Canada Council for the Arts.
 [Arstdata event structured data templates](https://culturecreates.github.io/artsdata-data-model/gabarits-jsonld/README.html) (to be used by web developers to implement custom metadata solutions)
 [Ways that arts organizations can use ChatGPT to improve their metadata markup](https://github.com/pair-cg/general-contributions/wiki/3.-Case-Study:-How-to-structure-performing-arts-information-using-computational-tools)
 
-## Use Case Experiments
-Structuring a performing arts event with Schema.org using GPT-3 
-[Structuring bluemouth inc.’s Cafe Sarajevo with MILOPA using GPT-3](https://github.com/pair-cg/general-contributions/wiki/3.-Case-Study:-How-to-structure-performing-arts-information-using-computational-tools#structuring-cafe-sarajevo-with-milopa-using-gpt-3)
-
 ## Sources:
 * Nesta, The Future of Digital Culture (2019) https://media.nesta.org.uk/documents/Digital-Culture-2019.pdf
 * Google, "About Rich Results & Structured Data":[ https://developers.google.com/search/docs/guides/intro-structured-data](https://developers.google.com/search/docs/guides/intro-structured-data)
