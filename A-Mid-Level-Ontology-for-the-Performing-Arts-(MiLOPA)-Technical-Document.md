@@ -90,3 +90,47 @@ Resource | Text, graphics, sound, video or anything else that can be identified 
 Statement | An assertion about a resource. Typically, statements assert that relations such as "part of" exist between resources, or that a resource has a particular value of a property, such as a "format" of "text/html.".
 Taxonomy | One of the forms of a controlled vocabulary, in which the uniquely identified concepts are arranged in a hierarchy that represents the relations between more specific and more general concepts.
 </div>
+
+<h3 dir="ltr" style="line-height:1.38;text-align: justify;margin-top:16pt;margin-bottom:4pt;" id="docs-internal-guid-635f6f95-7fff-10d4-70f8-698629f1110d"><span style="font-size:13.999999999999998pt;font-family:Arial;color:#434343;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Notation and Namespaces</span></h3><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Classes and properties from the </span><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:#ffff00;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">[]</span><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> are denoted in this specification using</span><a href="https://www.w3.org/TR/curie/" style="text-decoration:none;"><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> </span><span style="font-size:11pt;font-family:Arial;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Compact URIs</span></a><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"> [</span><a href="https://www.w3.org/TR/2020/NOTE-vocab-owl-time-rel-20200707/#bib-curie" style="text-decoration:none;"><span style="font-size:11pt;font-family:Arial;color:#1155cc;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:underline;-webkit-text-decoration-skip:none;text-decoration-skip-ink:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">curie</span></a><span style="font-size:11pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">].&nbsp;</span></p><p dir="ltr" style="line-height:1.38;text-align: justify;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The namespace for all classes and properties in MiLOPA is [...]</span></p><br /><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">The </span><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">MiLOPA </span><span style="font-size:12pt;font-family:Arial;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">extends and uses terms from other vocabularies. The table below indicates the full list of namespaces and prefixes used in this document.</span></p><br /><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Prefix | Namespace | Reference
+-- | -- | --
+dct | http://purl.org/dc/terms/ | [DC11]
+rdf | http://www.w3.org/1999/02/22-rdf-syntax-ns# | [RDF-CONCEPTS]
+rdfs | http://www.w3.org/2000/01/rdf-schema# | [RDF-SCHEMA]
+org | http://www.w3.org/ns/org# | [org]
+owl | http://www.w3.org/2002/07/owl# | [OWL2-PRIMER]
+skos | http://www.w3.org/2004/02/skos/core# | [SKOS-REFERENCE]
+time | http://www.w3.org/2006/time# | [OWL-TIME]
+
+</div>Notation and Namespaces
+
+Classes and properties from the [] are denoted in this specification using[ Compact URIs](https://www.w3.org/TR/curie/) [[curie](https://www.w3.org/TR/2020/NOTE-vocab-owl-time-rel-20200707/#bib-curie)]. 
+The namespace for all classes and properties in MiLOPA is [...]
+
+The MiLOPA extends and uses terms from other vocabularies. The table below indicates the full list of namespaces and prefixes used in this document.
+
+Prefix
+Namespace
+Reference
+dct
+http://purl.org/dc/terms/
+[[DC11](https://www.w3.org/TR/vocab-org/#bib-DC11)]
+ rdf
+[http://www.w3.org/1999/02/22-rdf-syntax-ns#](http://www.w3.org/1999/02/22-rdf-syntax-ns)
+[[RDF-CONCEPTS](https://www.w3.org/TR/vocab-org/#bib-RDF-CONCEPTS)]
+ rdfs
+[http://www.w3.org/2000/01/rdf-schema#](http://www.w3.org/2000/01/rdf-schema)
+[[RDF-SCHEMA](https://www.w3.org/TR/vocab-org/#bib-RDF-SCHEMA)]
+org
+[http://www.w3.org/ns/org#](http://www.w3.org/ns/org)
+  [[org](https://www.w3.org/TR/vocab-org/#org:Organization)]
+owl
+[http://www.w3.org/2002/07/owl#](http://www.w3.org/2002/07/owl)
+[[OWL2-PRIMER](https://www.w3.org/TR/vocab-org/#bib-OWL2-PRIMER)]
+skos
+[http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core)
+[[SKOS-REFERENCE](https://www.w3.org/TR/vocab-org/#bib-SKOS-REFERENCE)]
+time
+[http://www.w3.org/2006/time#](http://www.w3.org/2006/time)
+[[OWL-TIME](https://www.w3.org/TR/vocab-org/#bib-OWL-TIME)]
