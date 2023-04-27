@@ -1,6 +1,8 @@
 # MILOPA: A Mid-Level Ontology for the Performing Arts
 ## Open Source Handbook
 
+We acknowledge the support of the [Canada Council for the Arts](https://canadacouncil.ca/).
+
 ## I. Introduction
 ### Purpose and scope of this handbook.
 
