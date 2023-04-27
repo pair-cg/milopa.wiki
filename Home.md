@@ -109,7 +109,7 @@ Additionally, there are many contexts for creating an ontology. This ontology wa
 
 ## A Selection of Key MILOPA Concepts
 
-For full access to the information representation framework including the technical documentation, please see the PAIR-CG’s Github.
+For full access to the information representation framework including the technical documentation, please visit: [https://github.com/pair-cg/milopa](https://github.com/pair-cg/milopa).
 
 Here are a few important concepts that have been developed for MILOPA in order to address current gaps and challenges.
  
