@@ -89,27 +89,4 @@ Property | A field with a defined meaning used to describe a resource. A propert
 Resource | Text, graphics, sound, video or anything else that can be identified with a URI or other identification scheme. The PRISM Specification uses this term because it is not used in casual writing, so it can be used unambiguously in the PRISM Specification.
 Statement | An assertion about a resource. Typically, statements assert that relations such as "part of" exist between resources, or that a resource has a particular value of a property, such as a "format" of "text/html.".
 Taxonomy | One of the forms of a controlled vocabulary, in which the uniquely identified concepts are arranged in a hierarchy that represents the relations between more specific and more general concepts.
-
-</div>Authority File 		
-One of the forms of a controlled vocabulary, in which a list of uniquely identified entities, such as companies, authors, countries, employees, or customers, is maintained over time.
-Content 
-Content, as it is used in the PRISM Specification, is a non-normative term assumed to be a resource or a collection of resources. 			
-Content Provider 
-A publisher, business, portal site, person or entity making content available in any medium. 
-Controlled Vocabulary 
-A list of uniquely identified terms with known meaning. The list itself has a defined maintenance procedure and restricted update access. For example, an employee database is one type of controlled vocabulary. The list of terms (staff names) is uniquely identified (employee number) and is maintained by a known procedure and staff (the HR department). There are two major types of controlled vocabularies - authority files and taxonomies.
-Metadata 
-Information about a resource. In this specification, metadata is expressed as one or more properties. 						
-
-
-Property 
-A field with a defined meaning used to describe a resource. A property plus the value of that property for a specific resource is a statement about that resource.[ [W3C-RDF]](http://www.w3.org/TR/rdf-primer/) 
-Resource 
-Text, graphics, sound, video or anything else that can be identified with a URI or other identification scheme. The PRISM Specification uses this term because it is not used in casual writing, so it can be used unambiguously in the PRISM Specification. 
-Statement 
-An assertion about a resource. Typically, statements assert that relations such as "part of" exist between resources, or that a resource has a particular value of a property, such as a "format" of "text/html.". 				
-Taxonomy 
-One of the forms of a controlled vocabulary, in which the uniquely identified concepts are arranged in a hierarchy that represents the relations between more specific and more general concepts.
-
-
-
+</div>
